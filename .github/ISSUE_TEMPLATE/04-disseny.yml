@@ -1,0 +1,16 @@
+name: 🎨 Disseny
+description: Proposta o canvi visual (colors, tipografia, maquetes, logo)
+title: "[Disseny] "
+labels: ["disseny"]
+body:
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: Què vols canviar o proposar? Afegeix imatges o l'enllaç de Figma.
+    validations:
+      required: true
+  - type: input
+    id: figma
+    attributes:
+      label: Enllaç a Figma

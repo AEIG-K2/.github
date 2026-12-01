@@ -1,0 +1,23 @@
+name: ✍️ Contingut
+description: Textos, fotos o documents per a la web
+title: "[Contingut] "
+labels: ["contingut"]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Pàgina
+      placeholder: Unitats, Famílies, Documents...
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Text o canvi proposat
+  - type: checkboxes
+    id: privacitat
+    attributes:
+      label: Privacitat
+      options:
+        - label: Les fotos tenen autorització d'imatge i no s'identifica cap infant sense permís
+          required: true

@@ -1,64 +1,117 @@
 <div align="center">
 
-# ⚜️ AEiG K-2 · Godwin Austen
+<img src="https://raw.githubusercontent.com/AEIG-K2/.github/main/profile/banner.svg" alt="AEiG K-2 Godwin Austen · El Clot, Barcelona · des de 1981" width="100%">
 
-**Agrupament Escolta i Guia K-2 · El Clot · Barcelona**
+<br>
 
-*Educació en el lleure, a l'aire lliure i en comunitat. Des del Clot, apuntant tan amunt com el K2.*
+![Des de 1981](https://img.shields.io/badge/des%20de-1981-1E4FA3?style=for-the-badge)
+![Edats](https://img.shields.io/badge/de-6%20a%2018%20anys-F6C510?style=for-the-badge)
+![Dissabtes](https://img.shields.io/badge/dissabtes-17h%20a%2020h-1E4FA3?style=for-the-badge)
+![MEG](https://img.shields.io/badge/MEG-Barcelonès%20IV-F6C510?style=for-the-badge)
 
-![Estat](https://img.shields.io/badge/web-en%20construcció-1E4FA3)
-![Fulard](https://img.shields.io/badge/fulard-blau%20i%20groc-F6C510)
-![MEG](https://img.shields.io/badge/MEG-Barcelonès%20Sector%20IV-1E4FA3)
-![Idioma](https://img.shields.io/badge/idioma-català-F6C510)
+**Educació en el lleure, a l'aire lliure i en comunitat. Des del Clot, apuntant tan amunt com el K2.** 🏔️
 
 </div>
 
 ---
 
-## 👋 Qui som
+## ⚜️ Què és un cau?
 
-Som l'**AEiG K-2 Godwin Austen**, un agrupament escolta i guia del barri del **Clot** (Sant Martí, Barcelona) que forma part de **Minyons Escoltes i Guies de Catalunya** (Demarcació del Barcelonès, Sector IV).
+Un **cau** (o agrupament escolta) és un grup d'infants i joves que es troben cada setmana per **aprendre fent**: jocs, projectes, excursions i campaments a la natura, acompanyats per caps voluntaris.
 
-El nostre nom ve del **K2**, la segona muntanya més alta del món, també coneguda com a *Mount Godwin-Austen*. Ens recorda que els cims es fan pas a pas i en equip.
+L'escoltisme educa en valors com la **responsabilitat**, la **cooperació** i el **compromís** amb l'entorn, amb un objectiu clar: *deixar el món una mica millor de com l'hem trobat*. 🌍
 
-Cada **dissabte de 17 a 20 h**, al nostre cau del **carrer de la Muntanya, 16 bis**, infants i joves viuen l'escoltisme amb els seus caps.
+Els protagonistes són els mateixos infants i joves: ells decideixen què volen fer durant el curs i, entre tots, troben la manera de fer-ho realitat.
 
-## 🟦🟨 El nostre fulard
+## 🏕️ Qui som
 
-Fulard **blau** amb ribets **blau, groc, blau i groc**. Aquests són els colors de tot el que fem, també de la web.
+Som l'**Agrupament Escolta i Guia K-2 (Godwin Austen)**, el cau del barri del **Clot** (Sant Martí, Barcelona).
 
-## 🗂️ Repositoris
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Repo | Què hi ha |
+### 📜 La nostra història
+Vam néixer el **1981** a partir d'una escissió de l'AEiG **Rudyard Kipling**, juntament amb gent de l'AEiG **Montserrat-Xavier** de Sants. Després de voltar per diversos locals del barri, avui tenim casa a l'**Ateneu del Clot** (la Farinera).
+
+**+45 anys** fent escoltisme al Clot.
+
+</td>
+<td width="50%" valign="top">
+
+### 🏔️ Per què "K-2"?
+El **K2** és la segona muntanya més alta del món (8.611 m), també coneguda com a ***Mount Godwin-Austen***.
+
+Com en una ascensió, l'escoltisme és un camí que es fa **pas a pas i en equip**, unitat rere unitat, fins arribar al cim.
+
+</td>
+</tr>
+</table>
+
+### 🟦🟨 El nostre fulard
+**Blau** amb ribets **blau, groc, blau i groc**. Són els colors de tot el que fem.
+
+Formem part de **[Minyons Escoltes i Guies de Catalunya](https://www.escoltesiguies.cat)**, Demarcació del Barcelonès, Sector IV.
+
+## 🧭 Les unitats
+
+Cada unitat agrupa infants i joves d'edats semblants. Al K-2 el camí és com una ascensió amb els seus campaments base:
+
+| | Unitat | Edats | |
+|:---:|---|:---:|---|
+| 🦫 | **Castors i Llúdrigues** | 6 – 8 | Campament base: descobrir i jugar en grup |
+| 🐺 | **Llops i Daines** | 8 – 11 | Primeres ascensions: aventura i companyerisme |
+| 🧗 | **Ràngers i Noies Guia** | 11 – 14 | Mitja muntanya: projectes i autonomia |
+| ⛺ | **Pioners i Caravel·les** | 14 – 17 | Alta muntanya: compromís i servei |
+| 🏔️ | **Truc** | 17 – 18 | El cim: projectes propis i mirar endavant |
+
+## 📅 Com funcionem
+
+| | |
 |---|---|
-| [`WEB`](https://github.com/AEIG-K2/WEB) | La web de l'agrupament: codi, continguts i documentació |
-| [`Disseny`](https://github.com/AEIG-K2/Disseny) | Identitat visual: logo, colors, tipografies, maquetes |
-| [`.github`](https://github.com/AEIG-K2/.github) | Aquest perfil, plantilles d'issues i PR i normes comunes |
+| 🕔 **Quan** | Cada **dissabte de 17 a 20 h** |
+| 📍 **On** | **Ateneu del Clot** · c. de la Muntanya, 16 bis · Barcelona |
+| 🎒 **Sortides** | Un cap de setmana al mes marxem d'excursió |
+| ☀️ **Estiu** | Campaments d'estiu de cada unitat |
 
-## 🧭 Full de ruta de la web
+## 💻 Aquesta organització
 
-- [ ] **Fase 1:** Enfocament de la web
-- [ ] **Fase 2:** Disseny
-- [ ] **Fase 3:** Arquitectura i divisió de tasques
-- [ ] **Fase 4:** Revisió d'errors i últims canvis
-- [ ] **Fase 5:** Presentació al Consell
+Aquí centralitzem tot el projecte digital del K-2: la **web**, el **disseny** i el que vingui.
 
-Seguiment de tasques al **Project [Web K-2](https://github.com/orgs/AEIG-K2/projects/1)**.
+<table>
+<tr>
+<td align="center" width="33%">
 
-## 🤝 Com col·laborar
+### 🌐 [WEB](https://github.com/AEIG-K2/WEB)
+La nova web de l'agrupament: informació per a famílies, unitats, calendari, inscripcions i documents.
 
-Llegeix la [guia de col·laboració](https://github.com/AEIG-K2/.github/blob/main/CONTRIBUTING.md). En resum:
+</td>
+<td align="center" width="33%">
 
-1. Agafa una tasca del Project (o obre un issue amb la plantilla que toqui).
-2. Crea una branca: `feat/...`, `fix/...`, `docs/...` o `contingut/...`.
-3. Obre una Pull Request: cal **1 revisió** per entrar a `main`.
+### 🎨 [Disseny](https://github.com/AEIG-K2/Disseny)
+La identitat visual: logo, colors del fulard, tipografies i maquetes.
 
-> 🔐 **Privacitat:** mai pugem fotos d'infants ni dades personals als repositoris.
+</td>
+<td align="center" width="33%">
+
+### 📋 [Project Web K-2](https://github.com/orgs/AEIG-K2/projects/1)
+El tauler on organitzem les tasques de l'equip.
+
+</td>
+</tr>
+</table>
+
+## 📬 Contacte
+
+[![Instagram](https://img.shields.io/badge/Instagram-@aeig.k2-1E4FA3?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aeig.k2/)
+[![Correu](https://img.shields.io/badge/Correu-secre.k2@escoltesiguies.cat-F6C510?style=for-the-badge&logo=gmail&logoColor=14213D)](mailto:secre.k2@escoltesiguies.cat)
 
 ---
 
 <div align="center">
 
-**Sempre a punt!** 🏔️
+**Sempre a punt!** ⚜️
+
+<sub>Fet amb 💙💛 pels caps de l'AEiG K-2</sub>
 
 </div>

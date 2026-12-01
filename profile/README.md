@@ -1,14 +1,15 @@
 <div align="center">
 
-# ⚜️ AEiG K-2
+# ⚜️ AEiG K-2 · Godwin Austen
 
-**Agrupament Escolta i Guia K-2 · Barcelona**
+**Agrupament Escolta i Guia K-2 · El Clot · Barcelona**
 
-*Educació en el lleure, a l'aire lliure i en comunitat.*
+*Educació en el lleure, a l'aire lliure i en comunitat. Des del Clot, apuntant tan amunt com el K2.*
 
-![Estat](https://img.shields.io/badge/web-en%20construcció-orange)
-![Idioma](https://img.shields.io/badge/idioma-català-yellow)
-![Fet per](https://img.shields.io/badge/fet%20per-caps%20voluntaris-2ea44f)
+![Estat](https://img.shields.io/badge/web-en%20construcció-1E4FA3)
+![Fulard](https://img.shields.io/badge/fulard-blau%20i%20groc-F6C510)
+![MEG](https://img.shields.io/badge/MEG-Barcelonès%20Sector%20IV-1E4FA3)
+![Idioma](https://img.shields.io/badge/idioma-català-F6C510)
 
 </div>
 
@@ -16,19 +17,25 @@
 
 ## 👋 Qui som
 
-Som l'**AEiG K-2**, un agrupament escolta i guia de Barcelona. Cada dissabte, infants i joves de totes les edats viuen l'escoltisme amb els seus caps: activitats, sortides, campaments i molt de fulard.
+Som l'**AEiG K-2 Godwin Austen**, un agrupament escolta i guia del barri del **Clot** (Sant Martí, Barcelona) que forma part de **Minyons Escoltes i Guies de Catalunya** (Demarcació del Barcelonès, Sector IV).
 
-Aquesta organització de GitHub és on l'equip de caps construeix i manté la **web de l'agrupament**.
+El nostre nom ve del **K2**, la segona muntanya més alta del món, també coneguda com a *Mount Godwin-Austen*. Ens recorda que els cims es fan pas a pas i en equip.
+
+Cada **dissabte de 17 a 20 h**, al nostre cau del **carrer de la Muntanya, 16 bis**, infants i joves viuen l'escoltisme amb els seus caps.
+
+## 🟦🟨 El nostre fulard
+
+Fulard **blau** amb ribets **blau, groc, blau i groc**. Aquests són els colors de tot el que fem, també de la web.
 
 ## 🗂️ Repositoris
 
 | Repo | Què hi ha |
 |---|---|
-| [`WEB`](https://github.com/AEIG-K2/WEB) | La web de l'agrupament (Astro + CMS) |
-| [`Disseny`](https://github.com/AEIG-K2/Disseny) | Logo, colors, tipografies i maquetes |
-| [`.github`](https://github.com/AEIG-K2/.github) | Aquest perfil i les plantilles d'issues i PR |
+| [`WEB`](https://github.com/AEIG-K2/WEB) | La web de l'agrupament: codi, continguts i documentació |
+| [`Disseny`](https://github.com/AEIG-K2/Disseny) | Identitat visual: logo, colors, tipografies, maquetes |
+| [`.github`](https://github.com/AEIG-K2/.github) | Aquest perfil, plantilles d'issues i PR i normes comunes |
 
-## 🧭 Full de ruta
+## 🧭 Full de ruta de la web
 
 - [ ] **Fase 1:** Enfocament de la web
 - [ ] **Fase 2:** Disseny
@@ -36,14 +43,15 @@ Aquesta organització de GitHub és on l'equip de caps construeix i manté la **
 - [ ] **Fase 4:** Revisió d'errors i últims canvis
 - [ ] **Fase 5:** Presentació al Consell
 
-El seguiment de les tasques es fa al **Project "Web K-2"** de l'organització.
+Seguiment de tasques al **Project [Web K-2](https://github.com/orgs/AEIG-K2/projects/1)**.
 
 ## 🤝 Com col·laborar
 
-1. Agafa una tasca del Project (o obre un issue).
-2. Crea una branca: `feat/nom-tasca` o `fix/nom-error`.
+Llegeix la [guia de col·laboració](https://github.com/AEIG-K2/.github/blob/main/CONTRIBUTING.md). En resum:
+
+1. Agafa una tasca del Project (o obre un issue amb la plantilla que toqui).
+2. Crea una branca: `feat/...`, `fix/...`, `docs/...` o `contingut/...`.
 3. Obre una Pull Request: cal **1 revisió** per entrar a `main`.
-4. En fer merge, la web es publica automàticament ✨
 
 > 🔐 **Privacitat:** mai pugem fotos d'infants ni dades personals als repositoris.
 
@@ -51,6 +59,6 @@ El seguiment de les tasques es fa al **Project "Web K-2"** de l'organització.
 
 <div align="center">
 
-**Sempre a punt!** 🏕️
+**Sempre a punt!** 🏔️
 
 </div>
